@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 cd "$(dirname "$0")"
 R="python3 run_batch2.py"
 $R regress_n70 '{"n":70,"seeds":[0,20],"Ts":[2,4],"tall_max":90,"tl":300}'

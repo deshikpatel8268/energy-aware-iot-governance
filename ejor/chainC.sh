@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 cd "$(dirname "$0")"
 R="python3 run_batch.py"
 $R slack38_n70 70 0-20 base 3 8 5 0 2,4 90 1 120
