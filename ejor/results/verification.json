@@ -1,0 +1,52 @@
+{
+ "V1_max_rel_obj_diff_dense_vs_sparse": 7.510059755275708e-16,
+ "V2_tiny_instances": [
+  {
+   "n": 14,
+   "seed": 0,
+   "m": 65,
+   "brute_best": 159456.77024667864,
+   "milp": 159456.7702466786,
+   "sdrB": 159456.77024667864,
+   "static_dual": 159456.77024667864,
+   "err_milp": 1.546288388047911e-16
+  },
+  {
+   "n": 14,
+   "seed": 1,
+   "m": 65,
+   "brute_best": 52663.68005572232,
+   "milp": 52663.68005572232,
+   "sdrB": 52663.68005572232,
+   "static_dual": 55672.886411084575,
+   "err_milp": 0.0
+  },
+  {
+   "n": 16,
+   "seed": 2,
+   "m": 77,
+   "brute_best": 219801.79755114607,
+   "milp": 219801.79755114604,
+   "sdrB": 219801.79755114607,
+   "static_dual": 219801.79755114607,
+   "err_milp": 1.174672951529684e-16
+  },
+  {
+   "n": 16,
+   "seed": 3,
+   "m": 77,
+   "brute_best": 147693.71977802066,
+   "milp": 147693.7197780207,
+   "sdrB": 147693.71977802066,
+   "static_dual": 147693.71977802066,
+   "err_milp": 1.4074424145025756e-16
+  }
+ ],
+ "V2_pairs_tested": 10012,
+ "V2_dualsum_violations": 0,
+ "V2_pairs_complementary(supermodular)": 119,
+ "V2_pairs_substitutes(submodular)": 80,
+ "V3_saturated_arcs_tested": 105,
+ "V3_arcs_where_right_derivative_differs_from_reported_dual": 0,
+ "V3_examples(reported_dual,right_derivative)": []
+}

@@ -1,5 +1,21 @@
 # energy-aware-iot-governance
 
+## Current version: EJOR submission
+
+**Paper:** "Budgeted capacity expansion in energy-state-weighted multicommodity networks: limits of static shadow-price rankings and sequential re-pricing with a relaxation bound" (D. Hangal Nanaiah and C. D. Paternina-Arboleda, San Diego State University), submitted to the *European Journal of Operational Research*.
+
+**All code, data and results for this paper are in [`ejor/`](ejor/).** See [`ejor/README.md`](ejor/README.md) for setup, quick checks, the full run order, and which script produces each table and figure.
+
+- 196 frozen synthetic instances with SHA-256 checksums (`ejor/datasets/`). All data are synthetic and simulation-generated.
+- Experiment code, stored results, tables and figures.
+- Install: `pip install -r ejor/requirements.txt`; quick check: `cd ejor && python3 verify_datasets.py`.
+
+## Earlier versions (kept for the record)
+
+The material below documents earlier versions of this study (the original notebook, `reproducibility/` and `extended_analysis/`). It is not needed to reproduce the EJOR paper.
+
+---
+
 ## Repository scope and experimental provenance
 
 This repository contains two distinct computational components. The original dataset archive and documentation describe the initial network instances. The notebook `Energy_Aware_Governance_of_Large_Scale_Cyber_Physical_IoT_Networks_Final.ipynb` contains the original Pyomo/HiGHS analyses: it applies capacity preparation to these instances and produces the illustrative figures (multiplier trajectories, normalized flow comparison, and calibrated selected-node energy illustration).

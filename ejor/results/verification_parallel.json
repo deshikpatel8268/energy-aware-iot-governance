@@ -1,0 +1,10 @@
+{
+ "instances": 600,
+ "violations": {
+  "opt": 0,
+  "static": 0,
+  "submod": 0,
+  "formula": 0
+ },
+ "max_formula_error": 0
+}

@@ -1,0 +1,36 @@
+{
+ "note": "Smoke test of the runners reading the frozen files (no new experiments). Non-timing columns compared with the stored results.",
+ "round2_runner": {
+  "instances": "base_n70 seeds 0-2, budgets 5% and 10%",
+  "rows": 6,
+  "max_abs_difference_all_columns": 0.0,
+  "columns": [
+   "z0",
+   "dual",
+   "util",
+   "dualutil",
+   "sdr2",
+   "sdr4",
+   "sutil4",
+   "relax_bound",
+   "relax_round",
+   "dual_dualsum",
+   "n_pos_dual",
+   "n_sat"
+  ]
+ },
+ "round1_runner": {
+  "instances": "base_n70 seeds 0-1, budgets 5% and 10%",
+  "rows": 4,
+  "max_abs_difference_all_columns": 0.0,
+  "columns": [
+   "z0",
+   "dual",
+   "util",
+   "sdr2",
+   "sdr4",
+   "relax_round"
+  ]
+ },
+ "unsupported_configuration": "raises FileNotFoundError in frozen mode (e.g. 14 nodes); EJOR_SOURCE=generate builds it from the seed"
+}
