@@ -1,6 +1,8 @@
-# Study environment: Python 3.13, SciPy with HiGHS 1.12, single thread.
-numpy>=1.26
-scipy>=1.11
-pandas>=2.0
-networkx>=3.0
-matplotlib>=3.7
+# Original study: Python 3.13, SciPy with its bundled HiGHS 1.12, single thread.
+# The exact package versions of the original run were not recorded.
+# Tested (stored tables and numbers reproduced exactly, timings aside) with:
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+networkx==3.7
+matplotlib==3.11.2

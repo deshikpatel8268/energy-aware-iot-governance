@@ -2,7 +2,7 @@
 
 ## Current version: EJOR submission
 
-**Paper:** "Budgeted capacity expansion in energy-state-weighted multicommodity networks: limits of static shadow-price rankings and sequential re-pricing with a relaxation bound" (D. Hangal Nanaiah and C. D. Paternina-Arboleda, San Diego State University), submitted to the *European Journal of Operational Research*.
+**Paper:** "Budgeted capacity expansion in energy-state-weighted multicommodity networks: limits of static shadow-price rankings and sequential re-pricing with a relaxation bound" (D. Hangal Nanaiah and C. D. Paternina-Arboleda, San Diego State University), prepared for submission to the *European Journal of Operational Research*.
 
 **All code, data and results for this paper are in [`ejor/`](ejor/).** See [`ejor/README.md`](ejor/README.md) for setup, quick checks, the full run order, and which script produces each table and figure.
 

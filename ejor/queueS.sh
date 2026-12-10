@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 cd "$(dirname "$0")"
 R="python3 run_batch2.py"
 $R diag_slack612_n70 '{"n":70,"seeds":[0,20],"slack":[6,12],"Ts":[1],"diag":true,"tl":60}'

@@ -1,6 +1,6 @@
 # Reproducibility archive: EJOR submission (Draft 6)
 
-Code and data for "Budgeted capacity expansion in energy-state-weighted multicommodity networks: limits of static shadow-price rankings and sequential re-pricing with a relaxation bound" (submitted to the European Journal of Operational Research).
+Code and data for "Budgeted capacity expansion in energy-state-weighted multicommodity networks: limits of static shadow-price rankings and sequential re-pricing with a relaxation bound" (prepared for submission to the European Journal of Operational Research).
 
 All data in this study are **synthetic and simulation-generated**. No field or measured data are used.
 
@@ -25,7 +25,7 @@ The original code was AI-written and not independently validated by its authors;
 ```
 python3 -m pip install -r requirements.txt
 ```
-The study used Python 3.13 and SciPy with HiGHS 1.12, single thread. Other versions should reproduce the non-timing results; timings depend on the machine.
+The original study used Python 3.13 and SciPy with its bundled HiGHS 1.12, single thread; the exact package versions were not recorded. `requirements.txt` pins versions with which the stored tables and `results/numbers.json` were reproduced exactly (timings aside). Installing a separate HiGHS package does not change the HiGHS bundled with SciPy.
 
 ## Quick checks (minutes)
 ```
@@ -33,9 +33,14 @@ python3 verify_datasets.py   # 196 instances: files equal the generator output; 
 python3 verify.py
 python3 verify_parallel.py   # Proposition 6, exhaustive enumeration on 600 random instances
 ```
+Rebuilding the tables and figures from the stored results takes minutes: `python3 analyze2.py && python3 analyze3.py && python3 analyze4.py`.
 
-## Full run order (long)
-`bash run_all.sh` runs, in order: `chainC.sh` (round one), `queueQ.sh`, `queueR.sh`, `queueS.sh`, `queueP.sh` (round two), then `analyze2.py`, `analyze3.py`, `analyze4.py`. The stored outputs in `results/`, `tables/` and `figs/` are those reported in the paper; rerunning overwrites them.
+## Full rerun (long; run it in a copy)
+`bash run_all.sh` reruns every experiment of this paper and then rebuilds the tables and figures. It **overwrites** `results/`, `tables/` and `figs/`, so run it in a copy of this folder. Order: `queueA.sh` (base experiments, first 11 seeds of the 300-node study, greedy seeds 6-13 at 150 nodes), `chainC.sh` (round one), `queueQ.sh`, `queueR.sh`, `queueS.sh`, `queueP.sh` (round two), `mechanism.py`, `greedy_fallback_count.py`, `polyak_support.py`, the verification scripts, then `analyze2.py`, `analyze3.py`, `analyze4.py`. Every script stops at the first error.
+
+The commands in `queueA.sh` were not in the original archive. They were reconstructed from the parameters stored in the result files and checked by rerunning one seed of each on the frozen instances: all non-timing columns were identical to the stored results.
+
+Stored inputs from the earlier studies are not rerun here: `results/ext_investment_n*.csv` and `results/ext_pricing_polyak_n*.csv` are identical to `../extended_analysis/results_extended/` (produced by `../extended_analysis/run_extended.py`), and `results/study_investment.csv` comes from the earlier replicated study (`authors_code/`).
 
 ## Where the tables and figures come from
 | Output | Script |
