@@ -1,0 +1,6 @@
+# Study environment: Python 3.13, SciPy with HiGHS 1.12, single thread.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+networkx>=3.0
+matplotlib>=3.7
