@@ -10,6 +10,12 @@
 - Experiment code, stored results, tables and figures.
 - Install: `pip install -r ejor/requirements.txt`; quick check: `cd ejor && python3 verify_datasets.py`.
 
+## Second paper: criticality-guided budgeted estimation (EJOR)
+
+**Paper:** "Criticality-guided budgeted estimation of capacity adequacy in energy-aware multicommodity networks" (D. Hangal Nanaiah and C. D. Paternina-Arboleda, San Diego State University), prepared for submission to the *European Journal of Operational Research*.
+
+**Code, ground truth and replication results are in [`ejor_paper2/`](ejor_paper2/).** See [`ejor_paper2/README.md`](ejor_paper2/README.md). Families A and B are read from this repository (pinned commit `5a3aa51`, fetched by `ejor_paper2/fetch_external.sh`); family C (500-3,000 nodes) ships inside `ejor_paper2/familyC/`. Quick check: `cd ejor_paper2 && pip install -r requirements.txt && python3 smoke_test.py`.
+
 ## Earlier versions (kept for the record)
 
 The material below documents earlier versions of this study (the original notebook, `reproducibility/` and `extended_analysis/`). It is not needed to reproduce the EJOR paper.
