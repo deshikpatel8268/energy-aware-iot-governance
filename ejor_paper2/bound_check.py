@@ -1,4 +1,4 @@
-"""Numerical check of Proposition 6: kappa*(u with arcs J scaled by c) >= kappa*(u)/(1+(c-1)*pi(J))."""
+"""Numerical check of Proposition 2 (upgrade bound): kappa*(u with arcs J scaled by c) >= kappa*(u)/(1+(c-1)*pi(J))."""
 import sys,numpy as np
 from engine import Instance
 kind,n,sd=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]); NS=int(sys.argv[4])
